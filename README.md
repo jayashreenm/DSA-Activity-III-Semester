@@ -1,12 +1,11 @@
-# Data Structures and Applications – C Programs
+# Data Structures and Applications – C Programming Activity
 
 ## Overview
+This repository contains 14 C programs covering seven topics as part of the Data Structures and Applications course activity.
 
-This repository contains the C implementations of 14 data structure programs covering seven major topics as part of the Data Structures and Applications course activity.
+## Topics and Programs
 
-## Programs
-
-### 1. Stack and Queue
+### 1. Stack and Queue Applications
 - Stack Operations
 - Circular Queue Operations
 
@@ -16,11 +15,11 @@ This repository contains the C implementations of 14 data structure programs cov
 
 ### 3. Threaded Binary Trees
 - Threaded Binary Tree Inorder Traversal
-- Threaded Binary Tree Search
+- Search in Threaded Binary Tree
 
-### 4. Binary Search Trees
-- BST Creation and Traversal
-- BST Search
+### 4. Binary Search Trees (BST)
+- BST Creation and Inorder Traversal
+- Search in Binary Search Tree
 
 ### 5. Graphs and Graph Traversals
 - Breadth First Search (BFS)
@@ -32,34 +31,36 @@ This repository contains the C implementations of 14 data structure programs cov
 
 ### 7. Leftist Trees
 - Leftist Tree Insertion
-- Leftist Tree Delete Minimum
+- Delete Minimum from Leftist Tree
+
+## Repository Contents
+Each problem folder contains:
+- `solution.c` – C source code
+- `README.md` – Problem statement, algorithm, sample input/output, test cases, and complexity analysis.
 
 ## Technologies Used
 - Programming Language: C
-- Compiler: GCC / Dev-C++
+- Compiler: GCC
 
 ## Compilation and Execution
 
-Compile a program using:
-
+Compile:
 ```bash
-gcc filename.c -o output
+gcc solution.c -o solution
 ```
 
-Execute the compiled program:
-
-```bash
-./output
+Run on Windows:
+```powershell
+.\solution.exe
 ```
 
-## Repository Structure
-
-The repository contains 14 C source files, organised according to the topics covered in the course activity.
+Run on Linux:
+```bash
+./solution
+```
 
 ## Scope
-
-The programs demonstrate fundamental data structure operations, tree and graph traversals, searching techniques, hashing methods, and leftist tree operations.
+The programs demonstrate fundamental data structure operations, tree traversals, graph traversals, searching, hashing techniques, and leftist tree operations.
 
 ## License
-
 This repository is intended for academic and educational purposes.
